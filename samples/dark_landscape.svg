@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1123" height="794">
+  <rect fill="#1a1a2e" width="1123" height="794"/>
+  <text font-family="Georgia,serif" font-size="28" font-weight="bold" fill="#e8d5b7" text-anchor="middle" x="561" y="68">Common Chords</text>
+  <text font-family="Georgia,serif" font-size="16" font-style="italic" fill="#9a9ab0" text-anchor="middle" x="561" y="100">Key of C</text>
+  <text font-family="Georgia,serif" font-size="30" font-weight="bold" fill="#e8d5b7" text-anchor="middle" dominant-baseline="middle" x="146.00" y="140.00">C</text>
+  <rect fill="#e8d5b7" x="76.00" y="190.00" width="140.00" height="10.00"/>
+  <line stroke="#4a4a6a" stroke-width="1.00" x1="76.00" y1="238.00" x2="216.00" y2="238.00"/>
+  <line stroke="#4a4a6a" stroke-width="1.00" x1="76.00" y1="276.00" x2="216.00" y2="276.00"/>
+  <line stroke="#4a4a6a" stroke-width="1.00" x1="76.00" y1="314.00" x2="216.00" y2="314.00"/>
+  <line stroke="#4a4a6a" stroke-width="1.00" x1="76.00" y1="352.00" x2="216.00" y2="352.00"/>
+  <line stroke="#4a4a6a" stroke-width="1.00" x1="76.00" y1="390.00" x2="216.00" y2="390.00"/>
+  <line stroke="#6b6b8a" stroke-width="1.50" x1="76.00" y1="190.00" x2="76.00" y2="390.00"/>
+  <line stroke="#6b6b8a" stroke-width="1.50" x1="104.00" y1="190.00" x2="104.00" y2="390.00"/>
+  <line stroke="#6b6b8a" stroke-width="1.50" x1="132.00" y1="190.00" x2="132.00" y2="390.00"/>
+  <line stroke="#6b6b8a" stroke-width="1.50" x1="160.00" y1="190.00" x2="160.00" y2="390.00"/>
+  <line stroke="#6b6b8a" stroke-width="1.50" x1="188.00" y1="190.00" x2="188.00" y2="390.00"/>
+  <line stroke="#6b6b8a" stroke-width="1.50" x1="216.00" y1="190.00" x2="216.00" y2="390.00"/>
+  <line stroke="#e05555" stroke-width="2.50" stroke-linecap="round" x1="69.00" y1="171.00" x2="83.00" y2="185.00"/>
+  <line stroke="#e05555" stroke-width="2.50" stroke-linecap="round" x1="83.00" y1="171.00" x2="69.00" y2="185.00"/>
+  <circle fill="#c8a96e" cx="104.00" cy="295.00" r="12.00"/>
+  <circle fill="#c8a96e" cx="132.00" cy="257.00" r="12.00"/>
+  <circle fill="none" stroke="#c8a96e" stroke-width="2.00" cx="160.00" cy="178.00" r="7.00"/>
+  <circle fill="#c8a96e" cx="188.00" cy="219.00" r="12.00"/>
+  <circle fill="none" stroke="#c8a96e" stroke-width="2.00" cx="216.00" cy="178.00" r="7.00"/>
+  <text font-family="Georgia,serif" font-size="30" font-weight="bold" fill="#e8d5b7" text-anchor="middle" dominant-baseline="middle" x="428.00" y="140.00">D</text>
+  <rect fill="#e8d5b7" x="358.00" y="190.00" width="140.00" height="10.00"/>
+  <line stroke="#4a4a6a" stroke-width="1.00" x1="358.00" y1="238.00" x2="498.00" y2="238.00"/>
+  <line stroke="#4a4a6a" stroke-width="1.00" x1="358.00" y1="276.00" x2="498.00" y2="276.00"/>
+  <line stroke="#4a4a6a" stroke-width="1.00" x1="358.00" y1="314.00" x2="498.00" y2="314.00"/>
+  <line stroke="#4a4a6a" stroke-width="1.00" x1="358.00" y1="352.00" x2="498.00" y2="352.00"/>
+  <line stroke="#4a4a6a" stroke-width="1.00" x1="358.00" y1="390.00" x2="498.00" y2="390.00"/>
+  <line stroke="#6b6b8a" stroke-width="1.50" x1="358.00" y1="190.00" x2="358.00" y2="390.00"/>
+  <line stroke="#6b6b8a" stroke-width="1.50" x1="386.00" y1="190.00" x2="386.00" y2="390.00"/>
+  <line stroke="#6b6b8a" stroke-width="1.50" x1="414.00" y1="190.00" x2="414.00" y2="390.00"/>
+  <line stroke="#6b6b8a" stroke-width="1.50" x1="442.00" y1="190.00" x2="442.00" y2="390.00"/>
+  <line stroke="#6b6b8a" stroke-width="1.50" x1="470.00" y1="190.00" x2="470.00" y2="390.00"/>
+  <line stroke="#6b6b8a" stroke-width="1.50" x1="498.00" y1="190.00" x2="498.00" y2="390.00"/>
+  <line stroke="#e05555" stroke-width="2.50" stroke-linecap="round" x1="351.00" y1="171.00" x2="365.00" y2="185.00"/>
+  <line stroke="#e05555" stroke-width="2.50" stroke-linecap="round" x1="365.00" y1="171.00" x2="351.00" y2="185.00"/>
+  <line stroke="#e05555" stroke-width="2.50" stroke-linecap="round" x1="379.00" y1="171.00" x2="393.00" y2="185.00"/>
+  <line stroke="#e05555" stroke-width="2.50" stroke-linecap="round" x1="393.00" y1="171.00" x2="379.00" y2="185.00"/>
+  <circle fill="none" stroke="#c8a96e" stroke-width="2.00" cx="414.00" cy="178.00" r="7.00"/>
+  <circle fill="#c8a96e" cx="442.00" cy="257.00" r="12.00"/>
+  <circle fill="#c8a96e" cx="470.00" cy="295.00" r="12.00"/>
+  <circle fill="#c8a96e" cx="498.00" cy="257.00" r="12.00"/>
+  <text font-family="Georgia,serif" font-size="30" font-weight="bold" fill="#e8d5b7" text-anchor="middle" dominant-baseline="middle" x="710.00" y="140.00">E</text>
+  <rect fill="#e8d5b7" x="640.00" y="190.00" width="140.00" height="10.00"/>
+  <line stroke="#4a4a6a" stroke-width="1.00" x1="640.00" y1="238.00" x2="780.00" y2="238.00"/>
+  <line stroke="#4a4a6a" stroke-width="1.00" x1="640.00" y1="276.00" x2="780.00" y2="276.00"/>
+  <line stroke="#4a4a6a" stroke-width="1.00" x1="640.00" y1="314.00" x2="780.00" y2="314.00"/>
+  <line stroke="#4a4a6a" stroke-width="1.00" x1="640.00" y1="352.00" x2="780.00" y2="352.00"/>
+  <line stroke="#4a4a6a" stroke-width="1.00" x1="640.00" y1="390.00" x2="780.00" y2="390.00"/>
+  <line stroke="#6b6b8a" stroke-width="1.50" x1="640.00" y1="190.00" x2="640.00" y2="390.00"/>
+  <line stroke="#6b6b8a" stroke-width="1.50" x1="668.00" y1="190.00" x2="668.00" y2="390.00"/>
+  <line stroke="#6b6b8a" stroke-width="1.50" x1="696.00" y1="190.00" x2="696.00" y2="390.00"/>
+  <line stroke="#6b6b8a" stroke-width="1.50" x1="724.00" y1="190.00" x2="724.00" y2="390.00"/>
+  <line stroke="#6b6b8a" stroke-width="1.50" x1="752.00" y1="190.00" x2="752.00" y2="390.00"/>
+  <line stroke="#6b6b8a" stroke-width="1.50" x1="780.00" y1="190.00" x2="780.00" y2="390.00"/>
+  <circle fill="none" stroke="#c8a96e" stroke-width="2.00" cx="640.00" cy="178.00" r="7.00"/>
+  <circle fill="#c8a96e" cx="668.00" cy="257.00" r="12.00"/>
+  <circle fill="#c8a96e" cx="696.00" cy="257.00" r="12.00"/>
+  <circle fill="#c8a96e" cx="724.00" cy="219.00" r="12.00"/>
+  <circle fill="none" stroke="#c8a96e" stroke-width="2.00" cx="752.00" cy="178.00" r="7.00"/>
+  <circle fill="none" stroke="#c8a96e" stroke-width="2.00" cx="780.00" cy="178.00" r="7.00"/>
+  <text font-family="Georgia,serif" font-size="30" font-weight="bold" fill="#e8d5b7" text-anchor="middle" dominant-baseline="middle" x="992.00" y="140.00">F</text>
+  <rect fill="#e8d5b7" x="922.00" y="190.00" width="140.00" height="10.00"/>
+  <line stroke="#4a4a6a" stroke-width="1.00" x1="922.00" y1="238.00" x2="1062.00" y2="238.00"/>
+  <line stroke="#4a4a6a" stroke-width="1.00" x1="922.00" y1="276.00" x2="1062.00" y2="276.00"/>
+  <line stroke="#4a4a6a" stroke-width="1.00" x1="922.00" y1="314.00" x2="1062.00" y2="314.00"/>
+  <line stroke="#4a4a6a" stroke-width="1.00" x1="922.00" y1="352.00" x2="1062.00" y2="352.00"/>
+  <line stroke="#4a4a6a" stroke-width="1.00" x1="922.00" y1="390.00" x2="1062.00" y2="390.00"/>
+  <line stroke="#6b6b8a" stroke-width="1.50" x1="922.00" y1="190.00" x2="922.00" y2="390.00"/>
+  <line stroke="#6b6b8a" stroke-width="1.50" x1="950.00" y1="190.00" x2="950.00" y2="390.00"/>
+  <line stroke="#6b6b8a" stroke-width="1.50" x1="978.00" y1="190.00" x2="978.00" y2="390.00"/>
+  <line stroke="#6b6b8a" stroke-width="1.50" x1="1006.00" y1="190.00" x2="1006.00" y2="390.00"/>
+  <line stroke="#6b6b8a" stroke-width="1.50" x1="1034.00" y1="190.00" x2="1034.00" y2="390.00"/>
+  <line stroke="#6b6b8a" stroke-width="1.50" x1="1062.00" y1="190.00" x2="1062.00" y2="390.00"/>
+  <rect fill="#c8a96e" rx="7.00" ry="7.00" x="910.00" y="212.00" width="164.00" height="14.00"/>
+  <circle fill="#c8a96e" cx="978.00" cy="257.00" r="12.00"/>
+  <circle fill="#c8a96e" cx="1006.00" cy="295.00" r="12.00"/>
+  <circle fill="#c8a96e" cx="1034.00" cy="295.00" r="12.00"/>
+  <text font-family="Georgia,serif" font-size="30" font-weight="bold" fill="#e8d5b7" text-anchor="middle" dominant-baseline="middle" x="146.00" y="474.00">G</text>
+  <rect fill="#e8d5b7" x="76.00" y="524.00" width="140.00" height="10.00"/>
+  <line stroke="#4a4a6a" stroke-width="1.00" x1="76.00" y1="572.00" x2="216.00" y2="572.00"/>
+  <line stroke="#4a4a6a" stroke-width="1.00" x1="76.00" y1="610.00" x2="216.00" y2="610.00"/>
+  <line stroke="#4a4a6a" stroke-width="1.00" x1="76.00" y1="648.00" x2="216.00" y2="648.00"/>
+  <line stroke="#4a4a6a" stroke-width="1.00" x1="76.00" y1="686.00" x2="216.00" y2="686.00"/>
+  <line stroke="#4a4a6a" stroke-width="1.00" x1="76.00" y1="724.00" x2="216.00" y2="724.00"/>
+  <line stroke="#6b6b8a" stroke-width="1.50" x1="76.00" y1="524.00" x2="76.00" y2="724.00"/>
+  <line stroke="#6b6b8a" stroke-width="1.50" x1="104.00" y1="524.00" x2="104.00" y2="724.00"/>
+  <line stroke="#6b6b8a" stroke-width="1.50" x1="132.00" y1="524.00" x2="132.00" y2="724.00"/>
+  <line stroke="#6b6b8a" stroke-width="1.50" x1="160.00" y1="524.00" x2="160.00" y2="724.00"/>
+  <line stroke="#6b6b8a" stroke-width="1.50" x1="188.00" y1="524.00" x2="188.00" y2="724.00"/>
+  <line stroke="#6b6b8a" stroke-width="1.50" x1="216.00" y1="524.00" x2="216.00" y2="724.00"/>
+  <circle fill="#c8a96e" cx="76.00" cy="629.00" r="12.00"/>
+  <circle fill="#c8a96e" cx="104.00" cy="591.00" r="12.00"/>
+  <circle fill="none" stroke="#c8a96e" stroke-width="2.00" cx="132.00" cy="512.00" r="7.00"/>
+  <circle fill="none" stroke="#c8a96e" stroke-width="2.00" cx="160.00" cy="512.00" r="7.00"/>
+  <circle fill="none" stroke="#c8a96e" stroke-width="2.00" cx="188.00" cy="512.00" r="7.00"/>
+  <circle fill="#c8a96e" cx="216.00" cy="629.00" r="12.00"/>
+  <text font-family="Georgia,serif" font-size="30" font-weight="bold" fill="#e8d5b7" text-anchor="middle" dominant-baseline="middle" x="428.00" y="474.00">A</text>
+  <rect fill="#e8d5b7" x="358.00" y="524.00" width="140.00" height="10.00"/>
+  <line stroke="#4a4a6a" stroke-width="1.00" x1="358.00" y1="572.00" x2="498.00" y2="572.00"/>
+  <line stroke="#4a4a6a" stroke-width="1.00" x1="358.00" y1="610.00" x2="498.00" y2="610.00"/>
+  <line stroke="#4a4a6a" stroke-width="1.00" x1="358.00" y1="648.00" x2="498.00" y2="648.00"/>
+  <line stroke="#4a4a6a" stroke-width="1.00" x1="358.00" y1="686.00" x2="498.00" y2="686.00"/>
+  <line stroke="#4a4a6a" stroke-width="1.00" x1="358.00" y1="724.00" x2="498.00" y2="724.00"/>
+  <line stroke="#6b6b8a" stroke-width="1.50" x1="358.00" y1="524.00" x2="358.00" y2="724.00"/>
+  <line stroke="#6b6b8a" stroke-width="1.50" x1="386.00" y1="524.00" x2="386.00" y2="724.00"/>
+  <line stroke="#6b6b8a" stroke-width="1.50" x1="414.00" y1="524.00" x2="414.00" y2="724.00"/>
+  <line stroke="#6b6b8a" stroke-width="1.50" x1="442.00" y1="524.00" x2="442.00" y2="724.00"/>
+  <line stroke="#6b6b8a" stroke-width="1.50" x1="470.00" y1="524.00" x2="470.00" y2="724.00"/>
+  <line stroke="#6b6b8a" stroke-width="1.50" x1="498.00" y1="524.00" x2="498.00" y2="724.00"/>
+  <line stroke="#e05555" stroke-width="2.50" stroke-linecap="round" x1="351.00" y1="505.00" x2="365.00" y2="519.00"/>
+  <line stroke="#e05555" stroke-width="2.50" stroke-linecap="round" x1="365.00" y1="505.00" x2="351.00" y2="519.00"/>
+  <circle fill="none" stroke="#c8a96e" stroke-width="2.00" cx="386.00" cy="512.00" r="7.00"/>
+  <circle fill="#c8a96e" cx="414.00" cy="591.00" r="12.00"/>
+  <circle fill="#c8a96e" cx="442.00" cy="591.00" r="12.00"/>
+  <circle fill="#c8a96e" cx="470.00" cy="591.00" r="12.00"/>
+  <circle fill="none" stroke="#c8a96e" stroke-width="2.00" cx="498.00" cy="512.00" r="7.00"/>
+  <text font-family="Georgia,serif" font-size="30" font-weight="bold" fill="#e8d5b7" text-anchor="middle" dominant-baseline="middle" x="710.00" y="474.00">Am</text>
+  <rect fill="#e8d5b7" x="640.00" y="524.00" width="140.00" height="10.00"/>
+  <line stroke="#4a4a6a" stroke-width="1.00" x1="640.00" y1="572.00" x2="780.00" y2="572.00"/>
+  <line stroke="#4a4a6a" stroke-width="1.00" x1="640.00" y1="610.00" x2="780.00" y2="610.00"/>
+  <line stroke="#4a4a6a" stroke-width="1.00" x1="640.00" y1="648.00" x2="780.00" y2="648.00"/>
+  <line stroke="#4a4a6a" stroke-width="1.00" x1="640.00" y1="686.00" x2="780.00" y2="686.00"/>
+  <line stroke="#4a4a6a" stroke-width="1.00" x1="640.00" y1="724.00" x2="780.00" y2="724.00"/>
+  <line stroke="#6b6b8a" stroke-width="1.50" x1="640.00" y1="524.00" x2="640.00" y2="724.00"/>
+  <line stroke="#6b6b8a" stroke-width="1.50" x1="668.00" y1="524.00" x2="668.00" y2="724.00"/>
+  <line stroke="#6b6b8a" stroke-width="1.50" x1="696.00" y1="524.00" x2="696.00" y2="724.00"/>
+  <line stroke="#6b6b8a" stroke-width="1.50" x1="724.00" y1="524.00" x2="724.00" y2="724.00"/>
+  <line stroke="#6b6b8a" stroke-width="1.50" x1="752.00" y1="524.00" x2="752.00" y2="724.00"/>
+  <line stroke="#6b6b8a" stroke-width="1.50" x1="780.00" y1="524.00" x2="780.00" y2="724.00"/>
+  <line stroke="#e05555" stroke-width="2.50" stroke-linecap="round" x1="633.00" y1="505.00" x2="647.00" y2="519.00"/>
+  <line stroke="#e05555" stroke-width="2.50" stroke-linecap="round" x1="647.00" y1="505.00" x2="633.00" y2="519.00"/>
+  <circle fill="none" stroke="#c8a96e" stroke-width="2.00" cx="668.00" cy="512.00" r="7.00"/>
+  <circle fill="#c8a96e" cx="696.00" cy="591.00" r="12.00"/>
+  <circle fill="#c8a96e" cx="724.00" cy="591.00" r="12.00"/>
+  <circle fill="#c8a96e" cx="752.00" cy="553.00" r="12.00"/>
+  <circle fill="none" stroke="#c8a96e" stroke-width="2.00" cx="780.00" cy="512.00" r="7.00"/>
+  <text font-family="Georgia,serif" font-size="30" font-weight="bold" fill="#e8d5b7" text-anchor="middle" dominant-baseline="middle" x="992.00" y="474.00">Em</text>
+  <rect fill="#e8d5b7" x="922.00" y="524.00" width="140.00" height="10.00"/>
+  <line stroke="#4a4a6a" stroke-width="1.00" x1="922.00" y1="572.00" x2="1062.00" y2="572.00"/>
+  <line stroke="#4a4a6a" stroke-width="1.00" x1="922.00" y1="610.00" x2="1062.00" y2="610.00"/>
+  <line stroke="#4a4a6a" stroke-width="1.00" x1="922.00" y1="648.00" x2="1062.00" y2="648.00"/>
+  <line stroke="#4a4a6a" stroke-width="1.00" x1="922.00" y1="686.00" x2="1062.00" y2="686.00"/>
+  <line stroke="#4a4a6a" stroke-width="1.00" x1="922.00" y1="724.00" x2="1062.00" y2="724.00"/>
+  <line stroke="#6b6b8a" stroke-width="1.50" x1="922.00" y1="524.00" x2="922.00" y2="724.00"/>
+  <line stroke="#6b6b8a" stroke-width="1.50" x1="950.00" y1="524.00" x2="950.00" y2="724.00"/>
+  <line stroke="#6b6b8a" stroke-width="1.50" x1="978.00" y1="524.00" x2="978.00" y2="724.00"/>
+  <line stroke="#6b6b8a" stroke-width="1.50" x1="1006.00" y1="524.00" x2="1006.00" y2="724.00"/>
+  <line stroke="#6b6b8a" stroke-width="1.50" x1="1034.00" y1="524.00" x2="1034.00" y2="724.00"/>
+  <line stroke="#6b6b8a" stroke-width="1.50" x1="1062.00" y1="524.00" x2="1062.00" y2="724.00"/>
+  <circle fill="none" stroke="#c8a96e" stroke-width="2.00" cx="922.00" cy="512.00" r="7.00"/>
+  <circle fill="#c8a96e" cx="950.00" cy="591.00" r="12.00"/>
+  <circle fill="#c8a96e" cx="978.00" cy="591.00" r="12.00"/>
+  <circle fill="none" stroke="#c8a96e" stroke-width="2.00" cx="1006.00" cy="512.00" r="7.00"/>
+  <circle fill="none" stroke="#c8a96e" stroke-width="2.00" cx="1034.00" cy="512.00" r="7.00"/>
+  <circle fill="none" stroke="#c8a96e" stroke-width="2.00" cx="1062.00" cy="512.00" r="7.00"/>
+</svg>

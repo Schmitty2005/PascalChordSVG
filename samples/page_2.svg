@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="794" height="1123">
+  <rect fill="#ffffff" width="794" height="1123"/>
+  <text font-family="Georgia,serif" font-size="28" font-weight="bold" fill="#000000" text-anchor="middle" x="397" y="68">Minor &amp; Seventh Chords</text>
+  <text font-family="Georgia,serif" font-size="16" font-style="italic" fill="#444444" text-anchor="middle" x="397" y="100">Open &amp; Barre Positions  (2 of 3)</text>
+  <text font-family="Georgia,serif" font-size="30" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="middle" x="146.00" y="140.00">Bm</text>
+  <rect fill="#000000" x="76.00" y="190.00" width="140.00" height="10.00"/>
+  <line stroke="#888888" stroke-width="1.00" x1="76.00" y1="238.00" x2="216.00" y2="238.00"/>
+  <line stroke="#888888" stroke-width="1.00" x1="76.00" y1="276.00" x2="216.00" y2="276.00"/>
+  <line stroke="#888888" stroke-width="1.00" x1="76.00" y1="314.00" x2="216.00" y2="314.00"/>
+  <line stroke="#888888" stroke-width="1.00" x1="76.00" y1="352.00" x2="216.00" y2="352.00"/>
+  <line stroke="#888888" stroke-width="1.00" x1="76.00" y1="390.00" x2="216.00" y2="390.00"/>
+  <line stroke="#555555" stroke-width="1.50" x1="76.00" y1="190.00" x2="76.00" y2="390.00"/>
+  <line stroke="#555555" stroke-width="1.50" x1="104.00" y1="190.00" x2="104.00" y2="390.00"/>
+  <line stroke="#555555" stroke-width="1.50" x1="132.00" y1="190.00" x2="132.00" y2="390.00"/>
+  <line stroke="#555555" stroke-width="1.50" x1="160.00" y1="190.00" x2="160.00" y2="390.00"/>
+  <line stroke="#555555" stroke-width="1.50" x1="188.00" y1="190.00" x2="188.00" y2="390.00"/>
+  <line stroke="#555555" stroke-width="1.50" x1="216.00" y1="190.00" x2="216.00" y2="390.00"/>
+  <line stroke="#000000" stroke-width="2.50" stroke-linecap="round" x1="69.00" y1="171.00" x2="83.00" y2="185.00"/>
+  <line stroke="#000000" stroke-width="2.50" stroke-linecap="round" x1="83.00" y1="171.00" x2="69.00" y2="185.00"/>
+  <circle fill="#000000" cx="104.00" cy="257.00" r="12.00"/>
+  <circle fill="#000000" cx="132.00" cy="333.00" r="12.00"/>
+  <circle fill="#000000" cx="160.00" cy="333.00" r="12.00"/>
+  <circle fill="#000000" cx="188.00" cy="295.00" r="12.00"/>
+  <circle fill="#000000" cx="216.00" cy="257.00" r="12.00"/>
+  <text font-family="Georgia,serif" font-size="30" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="middle" x="405.00" y="140.00">Cm</text>
+  <rect fill="#000000" x="335.00" y="190.00" width="140.00" height="10.00"/>
+  <line stroke="#888888" stroke-width="1.00" x1="335.00" y1="238.00" x2="475.00" y2="238.00"/>
+  <line stroke="#888888" stroke-width="1.00" x1="335.00" y1="276.00" x2="475.00" y2="276.00"/>
+  <line stroke="#888888" stroke-width="1.00" x1="335.00" y1="314.00" x2="475.00" y2="314.00"/>
+  <line stroke="#888888" stroke-width="1.00" x1="335.00" y1="352.00" x2="475.00" y2="352.00"/>
+  <line stroke="#888888" stroke-width="1.00" x1="335.00" y1="390.00" x2="475.00" y2="390.00"/>
+  <line stroke="#555555" stroke-width="1.50" x1="335.00" y1="190.00" x2="335.00" y2="390.00"/>
+  <line stroke="#555555" stroke-width="1.50" x1="363.00" y1="190.00" x2="363.00" y2="390.00"/>
+  <line stroke="#555555" stroke-width="1.50" x1="391.00" y1="190.00" x2="391.00" y2="390.00"/>
+  <line stroke="#555555" stroke-width="1.50" x1="419.00" y1="190.00" x2="419.00" y2="390.00"/>
+  <line stroke="#555555" stroke-width="1.50" x1="447.00" y1="190.00" x2="447.00" y2="390.00"/>
+  <line stroke="#555555" stroke-width="1.50" x1="475.00" y1="190.00" x2="475.00" y2="390.00"/>
+  <line stroke="#000000" stroke-width="2.50" stroke-linecap="round" x1="328.00" y1="171.00" x2="342.00" y2="185.00"/>
+  <line stroke="#000000" stroke-width="2.50" stroke-linecap="round" x1="342.00" y1="171.00" x2="328.00" y2="185.00"/>
+  <circle fill="#000000" cx="363.00" cy="295.00" r="12.00"/>
+  <circle fill="#000000" cx="391.00" cy="371.00" r="12.00"/>
+  <circle fill="#000000" cx="419.00" cy="371.00" r="12.00"/>
+  <circle fill="#000000" cx="447.00" cy="333.00" r="12.00"/>
+  <circle fill="#000000" cx="475.00" cy="295.00" r="12.00"/>
+  <text font-family="Georgia,serif" font-size="30" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="middle" x="664.00" y="140.00">Fm</text>
+  <rect fill="#000000" x="594.00" y="190.00" width="140.00" height="10.00"/>
+  <line stroke="#888888" stroke-width="1.00" x1="594.00" y1="238.00" x2="734.00" y2="238.00"/>
+  <line stroke="#888888" stroke-width="1.00" x1="594.00" y1="276.00" x2="734.00" y2="276.00"/>
+  <line stroke="#888888" stroke-width="1.00" x1="594.00" y1="314.00" x2="734.00" y2="314.00"/>
+  <line stroke="#888888" stroke-width="1.00" x1="594.00" y1="352.00" x2="734.00" y2="352.00"/>
+  <line stroke="#888888" stroke-width="1.00" x1="594.00" y1="390.00" x2="734.00" y2="390.00"/>
+  <line stroke="#555555" stroke-width="1.50" x1="594.00" y1="190.00" x2="594.00" y2="390.00"/>
+  <line stroke="#555555" stroke-width="1.50" x1="622.00" y1="190.00" x2="622.00" y2="390.00"/>
+  <line stroke="#555555" stroke-width="1.50" x1="650.00" y1="190.00" x2="650.00" y2="390.00"/>
+  <line stroke="#555555" stroke-width="1.50" x1="678.00" y1="190.00" x2="678.00" y2="390.00"/>
+  <line stroke="#555555" stroke-width="1.50" x1="706.00" y1="190.00" x2="706.00" y2="390.00"/>
+  <line stroke="#555555" stroke-width="1.50" x1="734.00" y1="190.00" x2="734.00" y2="390.00"/>
+  <rect fill="#000000" rx="7.00" ry="7.00" x="582.00" y="212.00" width="164.00" height="14.00"/>
+  <circle fill="#000000" cx="650.00" cy="295.00" r="12.00"/>
+  <circle fill="#000000" cx="678.00" cy="295.00" r="12.00"/>
+  <circle fill="#000000" cx="706.00" cy="257.00" r="12.00"/>
+  <text font-family="Georgia,serif" font-size="30" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="middle" x="146.00" y="471.00">A7</text>
+  <rect fill="#000000" x="76.00" y="521.00" width="140.00" height="10.00"/>
+  <line stroke="#888888" stroke-width="1.00" x1="76.00" y1="569.00" x2="216.00" y2="569.00"/>
+  <line stroke="#888888" stroke-width="1.00" x1="76.00" y1="607.00" x2="216.00" y2="607.00"/>
+  <line stroke="#888888" stroke-width="1.00" x1="76.00" y1="645.00" x2="216.00" y2="645.00"/>
+  <line stroke="#888888" stroke-width="1.00" x1="76.00" y1="683.00" x2="216.00" y2="683.00"/>
+  <line stroke="#888888" stroke-width="1.00" x1="76.00" y1="721.00" x2="216.00" y2="721.00"/>
+  <line stroke="#555555" stroke-width="1.50" x1="76.00" y1="521.00" x2="76.00" y2="721.00"/>
+  <line stroke="#555555" stroke-width="1.50" x1="104.00" y1="521.00" x2="104.00" y2="721.00"/>
+  <line stroke="#555555" stroke-width="1.50" x1="132.00" y1="521.00" x2="132.00" y2="721.00"/>
+  <line stroke="#555555" stroke-width="1.50" x1="160.00" y1="521.00" x2="160.00" y2="721.00"/>
+  <line stroke="#555555" stroke-width="1.50" x1="188.00" y1="521.00" x2="188.00" y2="721.00"/>
+  <line stroke="#555555" stroke-width="1.50" x1="216.00" y1="521.00" x2="216.00" y2="721.00"/>
+  <line stroke="#000000" stroke-width="2.50" stroke-linecap="round" x1="69.00" y1="502.00" x2="83.00" y2="516.00"/>
+  <line stroke="#000000" stroke-width="2.50" stroke-linecap="round" x1="83.00" y1="502.00" x2="69.00" y2="516.00"/>
+  <circle fill="none" stroke="#000000" stroke-width="2.00" cx="104.00" cy="509.00" r="7.00"/>
+  <circle fill="#000000" cx="132.00" cy="588.00" r="12.00"/>
+  <circle fill="none" stroke="#000000" stroke-width="2.00" cx="160.00" cy="509.00" r="7.00"/>
+  <circle fill="#000000" cx="188.00" cy="588.00" r="12.00"/>
+  <circle fill="none" stroke="#000000" stroke-width="2.00" cx="216.00" cy="509.00" r="7.00"/>
+  <text font-family="Georgia,serif" font-size="30" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="middle" x="405.00" y="471.00">B7</text>
+  <rect fill="#000000" x="335.00" y="521.00" width="140.00" height="10.00"/>
+  <line stroke="#888888" stroke-width="1.00" x1="335.00" y1="569.00" x2="475.00" y2="569.00"/>
+  <line stroke="#888888" stroke-width="1.00" x1="335.00" y1="607.00" x2="475.00" y2="607.00"/>
+  <line stroke="#888888" stroke-width="1.00" x1="335.00" y1="645.00" x2="475.00" y2="645.00"/>
+  <line stroke="#888888" stroke-width="1.00" x1="335.00" y1="683.00" x2="475.00" y2="683.00"/>
+  <line stroke="#888888" stroke-width="1.00" x1="335.00" y1="721.00" x2="475.00" y2="721.00"/>
+  <line stroke="#555555" stroke-width="1.50" x1="335.00" y1="521.00" x2="335.00" y2="721.00"/>
+  <line stroke="#555555" stroke-width="1.50" x1="363.00" y1="521.00" x2="363.00" y2="721.00"/>
+  <line stroke="#555555" stroke-width="1.50" x1="391.00" y1="521.00" x2="391.00" y2="721.00"/>
+  <line stroke="#555555" stroke-width="1.50" x1="419.00" y1="521.00" x2="419.00" y2="721.00"/>
+  <line stroke="#555555" stroke-width="1.50" x1="447.00" y1="521.00" x2="447.00" y2="721.00"/>
+  <line stroke="#555555" stroke-width="1.50" x1="475.00" y1="521.00" x2="475.00" y2="721.00"/>
+  <line stroke="#000000" stroke-width="2.50" stroke-linecap="round" x1="328.00" y1="502.00" x2="342.00" y2="516.00"/>
+  <line stroke="#000000" stroke-width="2.50" stroke-linecap="round" x1="342.00" y1="502.00" x2="328.00" y2="516.00"/>
+  <circle fill="#000000" cx="363.00" cy="588.00" r="12.00"/>
+  <circle fill="#000000" cx="391.00" cy="550.00" r="12.00"/>
+  <circle fill="#000000" cx="419.00" cy="588.00" r="12.00"/>
+  <circle fill="none" stroke="#000000" stroke-width="2.00" cx="447.00" cy="509.00" r="7.00"/>
+  <circle fill="#000000" cx="475.00" cy="588.00" r="12.00"/>
+  <text font-family="Georgia,serif" font-size="30" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="middle" x="664.00" y="471.00">C7</text>
+  <rect fill="#000000" x="594.00" y="521.00" width="140.00" height="10.00"/>
+  <line stroke="#888888" stroke-width="1.00" x1="594.00" y1="569.00" x2="734.00" y2="569.00"/>
+  <line stroke="#888888" stroke-width="1.00" x1="594.00" y1="607.00" x2="734.00" y2="607.00"/>
+  <line stroke="#888888" stroke-width="1.00" x1="594.00" y1="645.00" x2="734.00" y2="645.00"/>
+  <line stroke="#888888" stroke-width="1.00" x1="594.00" y1="683.00" x2="734.00" y2="683.00"/>
+  <line stroke="#888888" stroke-width="1.00" x1="594.00" y1="721.00" x2="734.00" y2="721.00"/>
+  <line stroke="#555555" stroke-width="1.50" x1="594.00" y1="521.00" x2="594.00" y2="721.00"/>
+  <line stroke="#555555" stroke-width="1.50" x1="622.00" y1="521.00" x2="622.00" y2="721.00"/>
+  <line stroke="#555555" stroke-width="1.50" x1="650.00" y1="521.00" x2="650.00" y2="721.00"/>
+  <line stroke="#555555" stroke-width="1.50" x1="678.00" y1="521.00" x2="678.00" y2="721.00"/>
+  <line stroke="#555555" stroke-width="1.50" x1="706.00" y1="521.00" x2="706.00" y2="721.00"/>
+  <line stroke="#555555" stroke-width="1.50" x1="734.00" y1="521.00" x2="734.00" y2="721.00"/>
+  <line stroke="#000000" stroke-width="2.50" stroke-linecap="round" x1="587.00" y1="502.00" x2="601.00" y2="516.00"/>
+  <line stroke="#000000" stroke-width="2.50" stroke-linecap="round" x1="601.00" y1="502.00" x2="587.00" y2="516.00"/>
+  <circle fill="#000000" cx="622.00" cy="626.00" r="12.00"/>
+  <circle fill="#000000" cx="650.00" cy="588.00" r="12.00"/>
+  <circle fill="#000000" cx="678.00" cy="626.00" r="12.00"/>
+  <circle fill="#000000" cx="706.00" cy="550.00" r="12.00"/>
+  <circle fill="none" stroke="#000000" stroke-width="2.00" cx="734.00" cy="509.00" r="7.00"/>
+  <text font-family="Georgia,serif" font-size="30" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="middle" x="146.00" y="802.00">D7</text>
+  <rect fill="#000000" x="76.00" y="852.00" width="140.00" height="10.00"/>
+  <line stroke="#888888" stroke-width="1.00" x1="76.00" y1="900.00" x2="216.00" y2="900.00"/>
+  <line stroke="#888888" stroke-width="1.00" x1="76.00" y1="938.00" x2="216.00" y2="938.00"/>
+  <line stroke="#888888" stroke-width="1.00" x1="76.00" y1="976.00" x2="216.00" y2="976.00"/>
+  <line stroke="#888888" stroke-width="1.00" x1="76.00" y1="1014.00" x2="216.00" y2="1014.00"/>
+  <line stroke="#888888" stroke-width="1.00" x1="76.00" y1="1052.00" x2="216.00" y2="1052.00"/>
+  <line stroke="#555555" stroke-width="1.50" x1="76.00" y1="852.00" x2="76.00" y2="1052.00"/>
+  <line stroke="#555555" stroke-width="1.50" x1="104.00" y1="852.00" x2="104.00" y2="1052.00"/>
+  <line stroke="#555555" stroke-width="1.50" x1="132.00" y1="852.00" x2="132.00" y2="1052.00"/>
+  <line stroke="#555555" stroke-width="1.50" x1="160.00" y1="852.00" x2="160.00" y2="1052.00"/>
+  <line stroke="#555555" stroke-width="1.50" x1="188.00" y1="852.00" x2="188.00" y2="1052.00"/>
+  <line stroke="#555555" stroke-width="1.50" x1="216.00" y1="852.00" x2="216.00" y2="1052.00"/>
+  <line stroke="#000000" stroke-width="2.50" stroke-linecap="round" x1="69.00" y1="833.00" x2="83.00" y2="847.00"/>
+  <line stroke="#000000" stroke-width="2.50" stroke-linecap="round" x1="83.00" y1="833.00" x2="69.00" y2="847.00"/>
+  <line stroke="#000000" stroke-width="2.50" stroke-linecap="round" x1="97.00" y1="833.00" x2="111.00" y2="847.00"/>
+  <line stroke="#000000" stroke-width="2.50" stroke-linecap="round" x1="111.00" y1="833.00" x2="97.00" y2="847.00"/>
+  <circle fill="none" stroke="#000000" stroke-width="2.00" cx="132.00" cy="840.00" r="7.00"/>
+  <circle fill="#000000" cx="160.00" cy="919.00" r="12.00"/>
+  <circle fill="#000000" cx="188.00" cy="881.00" r="12.00"/>
+  <circle fill="#000000" cx="216.00" cy="919.00" r="12.00"/>
+  <text font-family="Georgia,serif" font-size="30" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="middle" x="405.00" y="802.00">E7</text>
+  <rect fill="#000000" x="335.00" y="852.00" width="140.00" height="10.00"/>
+  <line stroke="#888888" stroke-width="1.00" x1="335.00" y1="900.00" x2="475.00" y2="900.00"/>
+  <line stroke="#888888" stroke-width="1.00" x1="335.00" y1="938.00" x2="475.00" y2="938.00"/>
+  <line stroke="#888888" stroke-width="1.00" x1="335.00" y1="976.00" x2="475.00" y2="976.00"/>
+  <line stroke="#888888" stroke-width="1.00" x1="335.00" y1="1014.00" x2="475.00" y2="1014.00"/>
+  <line stroke="#888888" stroke-width="1.00" x1="335.00" y1="1052.00" x2="475.00" y2="1052.00"/>
+  <line stroke="#555555" stroke-width="1.50" x1="335.00" y1="852.00" x2="335.00" y2="1052.00"/>
+  <line stroke="#555555" stroke-width="1.50" x1="363.00" y1="852.00" x2="363.00" y2="1052.00"/>
+  <line stroke="#555555" stroke-width="1.50" x1="391.00" y1="852.00" x2="391.00" y2="1052.00"/>
+  <line stroke="#555555" stroke-width="1.50" x1="419.00" y1="852.00" x2="419.00" y2="1052.00"/>
+  <line stroke="#555555" stroke-width="1.50" x1="447.00" y1="852.00" x2="447.00" y2="1052.00"/>
+  <line stroke="#555555" stroke-width="1.50" x1="475.00" y1="852.00" x2="475.00" y2="1052.00"/>
+  <circle fill="none" stroke="#000000" stroke-width="2.00" cx="335.00" cy="840.00" r="7.00"/>
+  <circle fill="#000000" cx="363.00" cy="919.00" r="12.00"/>
+  <circle fill="none" stroke="#000000" stroke-width="2.00" cx="391.00" cy="840.00" r="7.00"/>
+  <circle fill="#000000" cx="419.00" cy="881.00" r="12.00"/>
+  <circle fill="none" stroke="#000000" stroke-width="2.00" cx="447.00" cy="840.00" r="7.00"/>
+  <circle fill="none" stroke="#000000" stroke-width="2.00" cx="475.00" cy="840.00" r="7.00"/>
+  <text font-family="Georgia,serif" font-size="30" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="middle" x="664.00" y="802.00">G7</text>
+  <rect fill="#000000" x="594.00" y="852.00" width="140.00" height="10.00"/>
+  <line stroke="#888888" stroke-width="1.00" x1="594.00" y1="900.00" x2="734.00" y2="900.00"/>
+  <line stroke="#888888" stroke-width="1.00" x1="594.00" y1="938.00" x2="734.00" y2="938.00"/>
+  <line stroke="#888888" stroke-width="1.00" x1="594.00" y1="976.00" x2="734.00" y2="976.00"/>
+  <line stroke="#888888" stroke-width="1.00" x1="594.00" y1="1014.00" x2="734.00" y2="1014.00"/>
+  <line stroke="#888888" stroke-width="1.00" x1="594.00" y1="1052.00" x2="734.00" y2="1052.00"/>
+  <line stroke="#555555" stroke-width="1.50" x1="594.00" y1="852.00" x2="594.00" y2="1052.00"/>
+  <line stroke="#555555" stroke-width="1.50" x1="622.00" y1="852.00" x2="622.00" y2="1052.00"/>
+  <line stroke="#555555" stroke-width="1.50" x1="650.00" y1="852.00" x2="650.00" y2="1052.00"/>
+  <line stroke="#555555" stroke-width="1.50" x1="678.00" y1="852.00" x2="678.00" y2="1052.00"/>
+  <line stroke="#555555" stroke-width="1.50" x1="706.00" y1="852.00" x2="706.00" y2="1052.00"/>
+  <line stroke="#555555" stroke-width="1.50" x1="734.00" y1="852.00" x2="734.00" y2="1052.00"/>
+  <circle fill="#000000" cx="594.00" cy="957.00" r="12.00"/>
+  <circle fill="#000000" cx="622.00" cy="919.00" r="12.00"/>
+  <circle fill="none" stroke="#000000" stroke-width="2.00" cx="650.00" cy="840.00" r="7.00"/>
+  <circle fill="none" stroke="#000000" stroke-width="2.00" cx="678.00" cy="840.00" r="7.00"/>
+  <circle fill="none" stroke="#000000" stroke-width="2.00" cx="706.00" cy="840.00" r="7.00"/>
+  <circle fill="#000000" cx="734.00" cy="881.00" r="12.00"/>
+</svg>
